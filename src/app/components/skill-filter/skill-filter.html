@@ -1,0 +1,20 @@
+<mat-grid-list cols="6" rowHeight="150px" gutterSize="8px" role="list">
+  @for (tile of tiles(); track tile) {
+    <mat-grid-tile
+      [colspan]="tile.cols"
+      [style.background]="tile.color"
+      [rowspan]="tile.rows">{{tile.text}}</mat-grid-tile>
+  }
+</mat-grid-list>
+
+<mat-grid-list cols="1" rowHeight="100px">
+  <mat-grid-tile>
+    <mat-button-toggle-group name="skillFilter" aria-label="Skill Filter" #skillFilter="matButtonToggleGroup" hideSingleSelectionIndicator="true" [value]="selectedSkill">
+      <mat-button-toggle value="frontend" (change)="filterSkills(skillFilter.value)">Frontend</mat-button-toggle>
+      <mat-button-toggle value="design" (change)="filterSkills(skillFilter.value)">Design</mat-button-toggle>
+      <mat-button-toggle value="softskills" (change)="filterSkills(skillFilter.value)">Softskills</mat-button-toggle>
+  </mat-button-toggle-group>
+  </mat-grid-tile>
+</mat-grid-list>
+
+

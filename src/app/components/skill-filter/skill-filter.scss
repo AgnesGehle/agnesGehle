@@ -1,0 +1,8 @@
+:host {
+    font-family: PT Serif, serif;
+    font-size: var(--mat-sys-title-large-size);
+
+    @media (max-width: 1080px) {
+      font-size: var(--mat-sys-title-medium-size);
+    }
+}

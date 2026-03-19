@@ -1,0 +1,94 @@
+
+// Include theming for Angular Material with `mat.theme()`.
+// This Sass mixin will define CSS variables that are used for styling Angular Material
+// components according to the Material 3 design spec.
+// Learn more about theming and how to use it for your application's
+// custom components at https://material.angular.dev/guide/theming
+@use '@angular/material' as mat;
+@use '_agnes_theme-colors' as my-theme;
+@use '_grid-layout';
+
+body {
+  // Default the application to a light color theme. This can be changed to
+  // `dark` to enable the dark color theme, or to `light dark` to defer to the
+  // user's system settings.
+  color-scheme: light dark;
+
+  // Set a default background, font and text colors for the application using
+  // Angular Material's system-level CSS variables. Learn more about these
+  // variables at https://material.angular.dev/guide/system-variables
+  color: var(--mat-sys-on-surface);
+  font: var(--mat-sys-body-medium);
+
+  // Reset the user agent margin.
+  margin: 0;
+}
+/* You can add global styles to this file, and also import other style files */
+
+html, body { 
+  height: 100%; 
+}
+
+body { 
+  padding: 1rem 0 0; 
+  font-family: PT Sans, sans-serif;
+  font-size: var(--mat-sys-body-large-size);
+  background: var(--mat-sys-surface-container-lowest);
+}
+
+.content-wrapper {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  //Icon colors corner top
+  --color-icon-top-1: var(--mat-sys-secondary);
+  --color-icon-top-2: var(--mat-sys-on-surface);
+
+  //General theme settigs
+  @include mat.theme((
+    color: (
+      primary: my-theme.$primary-palette,
+      tertiary: my-theme.$tertiary-palette
+    ),
+    typography: (
+      plain-family: PT Sans,
+      brand-family: PT Serif,
+      bold-weight: 900,
+      medium-weight: 500,
+      regular-weight: 300,
+    ),
+    density: 0,
+  ));
+
+  @include mat.theme-overrides((
+      on-tertiary: light-dark(#f2eef5, #f2eef5),
+      title-large-size: 20px,
+      body-large-size: 1.125rem,
+      surface-dim: light-dark(#1a1d22, #322f37),
+    ));
+
+  //Component settigs
+  @include mat.button-toggle-overrides((
+    background-color: var(--mat-sys-on-primary),
+    text-color: var(--mat-sys-primary),
+    divider-color: var(--mat-sys-primary),
+    selected-state-background-color: var(--mat-sys-primary),
+    selected-state-text-color: var(--mat-sys-on-primary),
+    label-text-size: var(--mat-sys-body-large-size)
+  ));
+
+  @include mat.card-overrides((
+    outlined-container-color: var(--mat-sys-surface-container-lowest),
+    outlined-outline-color: var(--mat-sys-neutral10),
+    title-text-size: var(--mat-sys-title-large-size)
+  ));
+}

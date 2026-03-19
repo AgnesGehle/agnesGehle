@@ -1,0 +1,45 @@
+:host {
+    --mat-card-title-text-font: PT Sans, sans-serif;
+    --mat-card-title-text-size: var(--mat-sys-title-large-size);
+    --mat-card-title-text-weight: 600;
+}
+
+mat-card-header {
+    border-top-left-radius: var(--mat-sys-corner-medium);
+    border-top-right-radius: var(--mat-sys-corner-medium);
+    background-color: var(--mat-sys-surface-dim);
+    justify-content: center;
+    padding: 16px;
+}
+
+mat-card-title {
+     color: var(--mat-sys-on-tertiary);
+}
+
+mat-card-content {
+    padding: 2rem;
+
+   div {
+    display: flex;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--mat-sys-surface-dim);
+
+    &:last-child {
+        border-bottom: none;
+    }
+
+    span {
+    
+      &:first-child {
+        flex: 0 0 35%;
+      }
+
+      &:last-child {
+        flex: 1;
+        text-align: right; 
+      }
+    }
+
+  }
+}

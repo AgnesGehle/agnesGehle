@@ -1,0 +1,11 @@
+:host {
+    margin-top: auto;
+    font-family: PT Serif, serif;
+}
+
+footer {
+    padding: .25rem;
+    width: 100%;
+    background-color: var(--mat-sys-surface-dim);
+    color: var(--mat-sys-on-tertiary);
+}

@@ -1,0 +1,27 @@
+:host {
+    --color-shape-bg: var(--mat-sys-secondary-container);
+    --color-hair: var(--mat-sys-on-surface);
+    --color-face: var(--mat-sys-on-surface);
+    --color-glasses: var(--mat-sys-primary);
+    --color-lips: var(--mat-sys-on-surface);
+}
+
+h1 {
+    margin-bottom: 2rem;;
+}
+
+.sidebar {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+
+    img {
+        width: 150px;
+        height: auto;
+    }
+
+    mat-icon {
+        height: 200px;
+        width: auto;
+    }
+}

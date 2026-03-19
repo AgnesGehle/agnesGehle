@@ -1,0 +1,14 @@
+<section class="content">
+    <h2>Ausblick</h2>
+
+    <div class="blender">
+        <div class="img-after" [style.--opacity]="opacity()">
+            <img src="/imgs/Garten-Holzdeck-2.jpg" />
+        </div>        
+        <img src="/imgs/Garten-Holzdeck-1.jpg" />
+    </div>
+
+    <mat-slider min="0" max="1" step="0.01">
+        <input matSliderThumb [(ngModel)]="opacity">
+    </mat-slider>
+</section>

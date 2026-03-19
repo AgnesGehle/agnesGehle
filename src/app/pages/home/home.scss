@@ -1,0 +1,50 @@
+:host {
+    --color-shape-bg: var(--mat-sys-secondary-container);
+    --color-hair: var(--mat-sys-on-surface);
+    --color-face: var(--mat-sys-on-surface);
+    --color-glasses: var(--mat-sys-primary);
+    --color-lips: var(--mat-sys-on-surface);
+
+     --icon-color: var(--mat-sys-on-surface);
+
+
+    mat-icon {
+        
+        &.icon-agnes {
+            height: 380px;
+            width: auto;
+        }
+
+        &.list-header {
+            --icon-color: var(--mat-sys-primary);
+            width: 30px;
+            height: auto;
+        }
+  }
+
+  --mat-list-list-item-label-text-size: 20px;
+}
+
+.main-content-home {
+    display: grid;
+    gap: 48px;
+}
+
+.sub-item {
+  padding-left: 24px !important; 
+}
+
+.sidebar-home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+        width: 380px;
+        height: auto;
+
+        @media (max-width: 767px) {
+            width: 200px;
+        }
+    }
+}

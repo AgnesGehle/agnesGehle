@@ -1,0 +1,24 @@
+:host {
+    --mat-slider-inactive-track-color: var(--mat-sys-primary-fixed-dim);
+}
+
+.content {
+    margin-bottom: 2rem;
+
+     .blender {
+        position: relative;
+
+         img {
+                width: 100%;
+            }
+            
+        div {
+            position: absolute;
+
+            &.img-after {
+                opacity: var(--opacity);
+            }
+        }
+
+     }
+}

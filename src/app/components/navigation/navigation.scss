@@ -1,0 +1,41 @@
+@use '@angular/material' as mat;
+
+:host {
+  @include mat.tabs-overrides((
+    active-focus-indicator-color: var(--mat-sys-primary),
+    active-focus-label-text-color: var(--mat-sys-primary),
+    active-label-text-color: var(--mat-sys-primary),
+    active-hover-label-text-color: var(--mat-sys-primary),
+    inactive-hover-label-text-color: var(--mat-sys-primary),
+    divider-color: var(--mat-sys-surface-dim),
+    divider-height: 1px,
+    active-indicator-height: 3px,
+  ));
+
+  --mat-tab-label-text-size: var(--mat-sys-body-large-size);
+  --color-shape-1: var(--mat-sys-secondary-container);
+  --color-shape-2: var(--mat-sys-on-surface);
+}
+section.nav {
+  position: relative;
+  
+  nav {
+      @media (min-width: 768px) {
+          width: 60%;
+          margin:0 auto;
+    }
+  }
+
+  mat-icon {
+    position: absolute;
+    top: -16px;
+    right: -1px;
+    width:200px;
+    height: 120px;
+
+     @media (max-width: 767px) {
+         width: 100px;
+         height: 75px;
+    }
+  }
+}
